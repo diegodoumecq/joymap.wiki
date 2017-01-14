@@ -3,7 +3,7 @@
 
   * Started using a Changelog
   * Changed how sticks work, instead of having a value of type object like { x: 0, y: 0 } they now are simple arrays of numbers [0, 0]
-  * Sticks now can have any number of axes instead of being forced into only having 2
+  * Sticks can now have any number of axes instead of being forced into only having 2
   * Implemented full rebinding support
   * Added the data structure parsedGamepad for ease of use
 
