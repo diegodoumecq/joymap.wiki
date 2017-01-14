@@ -1,5 +1,5 @@
 ## <sub>v0.6.0</sub>
-#### _Jan. 14, 2017_ — [Diff](https://github.com/diegodoumecq/joymap/compare/0.5.0...0.6.0)
+#### _Jan. 14, 2017_
 
   * Started using a Changelog
   * Changed how sticks work, instead of having a value of type object like { x: 0, y: 0} they now are simple arrays of numbers [0, 0]
@@ -8,7 +8,7 @@
   * Added the data structure parsedGamepad for ease of use
 
 ## <sub>v0.5.0 and previous versions</sub>
-#### _2016?_ — [Diff](https://github.com/diegodoumecq/joymap/compare/0.1.0...0.5.0)
+#### _2016?_
 
   * Built JoyMap from the ground up
   * Refactored it several times, including one complete rewrite
