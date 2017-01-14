@@ -8,7 +8,7 @@
   * Added the data structure parsedGamepad for ease of use
 
 ## <sub>v0.5.0 and previous versions</sub>
-#### _2016?_
+#### _2016_
 
   * Built JoyMap from the ground up
   * Refactored it several times, including one complete rewrite
