@@ -1,3 +1,11 @@
+## <sub>v0.6.1</sub>
+#### _Jan. 15, 2017_
+
+  * joyMap.removePlayer now takes a player and not a name as an argument
+  * Improved canvas example to allow multiple gamepads that can connect and disconnect
+  * Added alphanumeric checks to all functions that took names as arguments
+  * Added a proposal for event handling to roadmap
+
 ## <sub>v0.6.0</sub>
 #### _Jan. 14, 2017_
 
