@@ -1,3 +1,8 @@
+## <sub>v0.7.0</sub>
+#### _Jan. 21, 2017_
+
+  * Changed all of the methods for JoyMap and Player, but mostly for Player
+
 ## <sub>v0.6.1</sub>
 #### _Jan. 15, 2017_
 
