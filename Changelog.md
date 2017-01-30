@@ -1,3 +1,11 @@
+## <sub>v0.7.1</sub>
+#### _Jan. 30, 2017_
+
+  * Implemented Exporting and Importing of Player configurations
+  * Cleaned up the canvas example of every dependency and ES6 feature so that it's simpler and less difficult to understand for new js developers
+  * Added option to memoize button, stick and mapper results
+  * Added fast-memoize as a dependency to do the memoization
+
 ## <sub>v0.7.0</sub>
 #### _Jan. 21, 2017_
 
