@@ -1,3 +1,15 @@
+## <sub>v0.7.2</sub>
+#### _Feb. 15, 2017_
+
+  * Made memoization mandatory, its no longer opt-out
+  * JoyMap no longer parses all buttons on each poll and now handles that logic on button data request
+  * Mappers now only receive the player object as argument
+  * Removed player name because it wasn't necessary and bloated the API
+  * Made canvas example's use of mappers more interesting
+  * Added support for multiple gamepads to stateLog example
+  * Improved flowtype type names
+  * Updated flowtyped declarations
+
 ## <sub>v0.7.1</sub>
 #### _Jan. 30, 2017_
 
