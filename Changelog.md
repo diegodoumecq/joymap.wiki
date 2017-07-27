@@ -1,3 +1,12 @@
+## <sub>v1.0.1</sub>
+#### _Jul. 27, 2017_
+
+  * Made memoization mandatory, its no longer opt-out
+  * Made memoization mandatory, its no longer opt-out
+  * Made memoization mandatory, its no longer opt-out
+  * Made memoization mandatory, its no longer opt-out
+  * Made memoization mandatory, its no longer opt-out
+
 ## <sub>v0.7.2</sub>
 #### _Feb. 15, 2017_
 
