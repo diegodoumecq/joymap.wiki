@@ -1,9 +1,14 @@
 ## <sub>v1.0.1</sub>
 #### _Jul. 27, 2017_
 
-  * Made memoization mandatory, its no longer opt-out
-  * Made memoization mandatory, its no longer opt-out
-  * Made memoization mandatory, its no longer opt-out
+  * Refactored the Player structure into modules
+  * Added new module type to handle inputs by events
+  * Removed flowtype due to excesive development friction
+  * Added new example: fighting game training mode input cache
+  * Removed ava references and config
+  * Added lodash as a dependency and replaced a bunch of functions with it
+  * Now build outputs babelized code as well as a min js file
+  * Updated webpack & babel dependencies
   * Made memoization mandatory, its no longer opt-out
   * Made memoization mandatory, its no longer opt-out
 
