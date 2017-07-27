@@ -9,8 +9,6 @@
   * Added lodash as a dependency and replaced a bunch of functions with it
   * Now build outputs babelized code as well as a min js file
   * Updated webpack & babel dependencies
-  * Made memoization mandatory, its no longer opt-out
-  * Made memoization mandatory, its no longer opt-out
 
 ## <sub>v0.7.2</sub>
 #### _Feb. 15, 2017_
