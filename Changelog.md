@@ -8,7 +8,7 @@
   * Added new example that showcases rumble support and full window canvas
   * Improved the video example
   * Removed classes from the React example and now it uses React hooks
-  * Replaced css modules and replaced with styled components in the React example
+  * Removed css modules and replaced them with styled components in the React example
   * Updated ALL dependencies
   * Added prettier and forced its use through a husky (git commit hooks)
   * Reduced indentation from 4 to 2 spaces
