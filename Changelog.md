@@ -1,3 +1,18 @@
+## <sub>v2.0.0</sub>
+#### _Apr. 16, 2020_
+
+  * Refactored the query module's *get* functions to be more declarative and clear on what they actually return
+  * Added rumble support
+  * Added Typescript types for internal and external use
+  * Removed the Rx dependency to halve the size of the library (made it so you need to pass the rxjs and operators as an argument on module creation)
+  * Added new example that showcases rumble support and full window canvas
+  * Improved the video example
+  * Removed classes from the React example and now it uses React hooks
+  * Replaced css modules and replaced with styled components in the React example
+  * Updated ALL dependencies
+  * Added prettier and forced its use through a husky (git commit hooks)
+  * Reduced indentation from 4 to 2 spaces
+
 ## <sub>v1.0.1</sub>
 #### _Jul. 27, 2017_
 
