@@ -1,10 +1,21 @@
+## <sub>v2.1.0</sub>
+#### _Apr. 23, 2020_
+
+  * BREAKING CHANGE: changed the name of the function from createJoyMap to createJoymap
+  * Moved the types to the root of the library for easy importing
+  * Fixed bug that was blocking TS types from being exported properly
+  * Centralized ALL of the examples into a single page
+  * Made that single page the github-pages of the library
+  * Made several improvements to every example
+  * Added programatically generated buttons that point to codesandbox to offer easy live editing
+
 ## <sub>v2.0.0</sub>
 #### _Apr. 16, 2020_
 
-  * Refactored the query module's *get* functions to be more declarative and clear on what they actually return
+  * BREAKING CHANGE: Refactored the query module's *get* functions to be more declarative and clear on what they actually return
+  * BREAKING CHANGE: Removed the Rx dependency to halve the size of the library (made it so you need to pass the rxjs and operators as an argument on module creation)
   * Added rumble support
   * Added Typescript types for internal and external use
-  * Removed the Rx dependency to halve the size of the library (made it so you need to pass the rxjs and operators as an argument on module creation)
   * Added new example that showcases rumble support and full window canvas
   * Improved the video example
   * Removed classes from the React example and now it uses React hooks
