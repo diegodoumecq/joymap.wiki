@@ -1,4 +1,4 @@
-## <sub>v2.1.0</sub>
+## <sub>v2.1.1</sub>
 #### _Apr. 23, 2020_
 
   * BREAKING CHANGE: changed the name of the function from createJoyMap to createJoymap
